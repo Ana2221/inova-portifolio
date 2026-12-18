@@ -97,6 +97,19 @@ main {
 .card a:hover { text-decoration: none; }
 @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
 
+/* Formulário de demonstração */
+.project-form { width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 16px; }
+.form-field { display: flex; flex-direction: column; gap: 6px; }
+.form-field label { font-size: 12px; font-weight: 500; }
+.form-field input, .form-field textarea {
+  width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 6px;
+  color: var(--text); background: var(--glass); font: inherit; font-size: 12px;
+}
+.form-field textarea { resize: vertical; }
+.form-field [aria-invalid="true"] { border-color: #b42318; }
+.field-error { min-height: 14px; color: #b42318; font-size: 11px; }
+.form-status { min-height: 18px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+
 /* Redes e voltar */
 .social { display: flex; gap: 20px; align-items: center; }
 .social a { color: var(--text); display: inline-flex; padding: 4px; border-radius: 4px; }

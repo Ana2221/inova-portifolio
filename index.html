@@ -40,6 +40,33 @@ aprendiz.</p>
     <button class="back" data-go="home">Voltar</button>
   </section>
 
+  <section class="view" id="formulario" aria-label="Formulário com validação">
+    <div class="section-heading">
+      <h1>Formulário com validação</h1>
+      <p>Preencha os campos para testar as validações.</p>
+    </div>
+    <form class="project-form" id="form-contato" novalidate>
+      <div class="form-field">
+        <label for="form-nome">Nome</label>
+        <input id="form-nome" name="nome" type="text" autocomplete="name" required minlength="3" aria-describedby="erro-nome">
+        <span class="field-error" id="erro-nome"></span>
+      </div>
+      <div class="form-field">
+        <label for="form-email">E-mail</label>
+        <input id="form-email" name="email" type="email" autocomplete="email" required aria-describedby="erro-email">
+        <span class="field-error" id="erro-email"></span>
+      </div>
+      <div class="form-field">
+        <label for="form-mensagem">Mensagem</label>
+        <textarea id="form-mensagem" name="mensagem" rows="4" required minlength="10" aria-describedby="erro-mensagem"></textarea>
+        <span class="field-error" id="erro-mensagem"></span>
+      </div>
+      <button class="btn" type="submit">Validar formulário</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+    <button class="back" data-go="projetos">Voltar aos projetos</button>
+  </section>
+
   <section class="view" id="certificados" aria-label="Certificados">
     <div class="section-heading">
       <h1>Certificados</h1>
